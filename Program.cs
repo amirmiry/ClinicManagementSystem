@@ -407,4 +407,27 @@ class Program
     }
 
 
+    static void addVisit()
+    {
+                                                            //Doctor  ro  ba boimar mach  kardan to list be onvaneh yek set .
+        Console.Write("Id Bimar");
+        int pid = Convert.ToInt32(Console.ReadLine());
+        Console.Write("\" Id doctor");
+        int did = Convert.ToInt32(Console.ReadLine());
+        Console.Write("Time: ");
+        string t = Console.ReadLine();
+
+                                                            //Ba kami estefadeh az mataleb motrfavet  true ,  false  braye etminan vojod doctor bimar .
+        Patient p = patients.Find(x => x.Id == pid);
+        Doctor d = doctors.Find(x => x.Id == did);
+
+        if (p != null && d != null)
+        {
+            visits.Add($"Patient {p.name} {p.lastname} with Dr.{d.lastname} at {t}");
+            Console.WriteLine("Visit added");
+        }
+        else Console.WriteLine("Invalid ids!");
+    }
+
+
 }
