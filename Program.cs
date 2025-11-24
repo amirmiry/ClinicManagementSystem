@@ -194,6 +194,22 @@ class Program
 
     }
 
+     //jost jo bimar id in p llisty
+
+    static void searchPatientId()
+    {
+        Console.Write("Id Bimar");
+        int id = Convert.ToInt32(Console.ReadLine());
+        foreach (var p in patients)
+            if (p.Id == id)
+            {
+                p.namayeshEtelaat();
+                return;
+            }
+        Console.WriteLine("Not found");
+    }
+
+
 
 
 }
