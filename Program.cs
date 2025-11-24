@@ -154,6 +154,27 @@ class Program
         }
     }
 
+//Adding new p in list of p
+    static void addPatient()
+    {
+        Console.Write("Esm: ");
+        string n = Console.ReadLine();
+        Console.Write("Shomare:");
+        int num = 0;
+        try
+        {
+          num = Convert.ToInt32(Console.ReadLine());
+        }
+        catch
+        {
+            Console.WriteLine("invallid number");
+        }
+        Console.Write("Bimar Id:");
+        int id = Convert.ToInt32(Console.ReadLine());
+        Console.Write("Lname: ");
+        string l = Console.ReadLine();
+        patients.Add(new Patient(id, n, l,num ));
+    }
 
 
 
