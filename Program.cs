@@ -242,4 +242,34 @@ class Program
     }
 
 
+ //new doctor
+    static void addDoctor()
+    {
+        Console.Write("Name: ");
+        string n = Console.ReadLine();
+
+        Console.Write("Doctor Id");
+        int id = Convert.ToInt32(Console.ReadLine());
+
+        Console.Write("shomare:");
+        int num = 0 ;
+        try
+        {
+           num = Convert.ToInt32(Console.ReadLine());
+        }
+        catch
+        {
+            Console.WriteLine("invallid number");
+        }
+
+        Console.Write("Lastname: ");
+        string l = Console.ReadLine();
+
+        Console.Write("Spec: ");
+        string s = Console.ReadLine();
+
+        doctors.Add(new Doctor(id, n, l,num, s));
+    }
+
+
 }
