@@ -446,5 +446,13 @@ class Program
     }
 
 
+    static void showVisits()
+    {
+                                            //Ba check kardan tedad azaye list haye marbote be doctor bimar ya visit mishavad fahmid tedad doctor ya visits hara
+        if (visits.Count == 0)
+            Console.WriteLine("No visits");
+        foreach (var v in visits)
+            Console.WriteLine(v);
+    }
 
 }
