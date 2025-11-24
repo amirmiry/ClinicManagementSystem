@@ -356,5 +356,19 @@ class Program
     }
 
 
+    static void searchEmployeeId()
+    {
+        Console.WriteLine("Id Karmand:");
+        int id = Convert.ToInt32(Console.ReadLine());
+        foreach (var e in employees)
+            if (e.Id == id)
+            {
+                e.namayeshEtelaat();
+                return;
+            }
+        Console.WriteLine("Not found");
+    }
+
+
 
 }
