@@ -317,4 +317,24 @@ class Program
     }
 
 
+
+    static void addEmployee()
+    {
+        Console.Write("Esm: ");
+        string n = Console.ReadLine();
+
+        Console.Write("Id:");
+        int id = Convert.ToInt32(Console.ReadLine());
+
+     
+        Console.Write("shomare:");
+        int num = Convert.ToInt32(Console.ReadLine());
+
+        Console.Write("Lastname: ");
+        string l = Console.ReadLine();
+
+        Console.Write("salary: ");
+        int s = Convert.ToInt32(Console.ReadLine());
+        employees.Add(new Employee(id, n, l,num, s));
+    }
 }
