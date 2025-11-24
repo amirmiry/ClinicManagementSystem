@@ -58,3 +58,20 @@ class Doctor : Person
         Console.WriteLine($"Doctor: {Id}/n{name}/n{lastname}\n{Number}\nSpec:{spec}");
     }
 }
+
+
+class Employee : Person
+{
+    public int salary;
+
+    public Employee(int id, string name, string lastname, int Num, int Salary) : base(id, name, lastname,Num)
+    {
+       salary = Salary;
+    }
+
+    public override void namayeshEtelaat()
+    {
+        Console.WriteLine($"Employee: {Id}\n{name}\n{lastname}\n{Number}Salary:{salary}");
+    }
+}
+
