@@ -270,6 +270,16 @@ class Program
 
         doctors.Add(new Doctor(id, n, l,num, s));
     }
+    
+   //tedad doctor 
+    static void showDoctors()
+    {
+        if (doctors.Count == 0)
+            Console.WriteLine("No doctors");
+        else
+            foreach (var d in doctors)
+                d.namayeshEtelaat();
+    }
 
 
 }
