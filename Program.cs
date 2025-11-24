@@ -337,4 +337,24 @@ class Program
         int s = Convert.ToInt32(Console.ReadLine());
         employees.Add(new Employee(id, n, l,num, s));
     }
+
+
+    static void searchEmployeeName()
+    {
+        bool found = false;
+        Console.Write("Enter name: ");
+        string n = Console.ReadLine();
+
+        foreach (var e in employees)
+            if (e.name == n)
+            {
+                e.namayeshEtelaat();
+                found = true;
+            }
+        if (!found)
+            Console.WriteLine("Not found");
+    }
+
+
+
 }
