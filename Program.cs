@@ -85,6 +85,47 @@ class Program
     static List<Employee> employees = new List<Employee>();
     static List<string> visits = new List<string>();
 
+ static void Main()
+    {
+        bool flag = true;
+        while (flag)
+        {
+            Console.WriteLine("Main Menu:");
+            Console.WriteLine("1.Panel modirat Bimaran");
+            Console.WriteLine("2.Panel modirat Doctoran");
+            Console.WriteLine("3.Panel modirat Karmandan");
+            Console.WriteLine("4.Panel modirat Visitha");
+            Console.WriteLine("5.Exite");
+            int ch;
+            ch = Convert.ToInt32(Console.ReadLine());
+            switch (ch)
+            {
+                case 1:
+                    menuPatients();
+                    break;
+                case 2:
+                    menuDoctors();
+                    break;
+                case 3:
+                    menuEmployees();
+                    break;
+                case 4:
+                    menuVisits();
+                    break;
+                case 5:
+                    flag = false;
+                    break;
+                default:
+                    Console.WriteLine("Try again");
+                    break;
+
+            }
+        }
+}
+
+
+
+
 
 
 
