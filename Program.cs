@@ -430,4 +430,21 @@ class Program
     }
 
 
+
+    static void deleteVisit()
+                                                    //in bakhsh braye in kar niaz be esm ya time dard ! . . .
+    {                                                                      
+        Console.Write("Enter keyword to delete (part of visit text) time/name:  ");
+        string key = Console.ReadLine();
+        string v = visits.Find(x => x.Contains(key));
+        if (v != null)
+        {
+            visits.Remove(v);
+            Console.WriteLine("Visit deleted . . .");
+        }
+        else Console.WriteLine("Not found!");
+    }
+
+
+
 }
