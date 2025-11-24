@@ -122,7 +122,37 @@ class Program
             }
         }
 }
+    // -Patients menu -
+    static void menuPatients()
+    {
+        bool flag = true;
+        while (flag)
+        {
+            Console.WriteLine("Panel Bimar:");
+            Console.WriteLine("1.Bimaar Jadid");
+            Console.WriteLine("2.Jostjo ba Esm");
+            Console.WriteLine("3.Jostjo ba id");
+            Console.WriteLine("4.Exit");
+            int c;
+            c = Convert.ToInt32(Console.ReadLine());
 
+            switch (c)
+            {
+                case 1:
+                    addPatient();
+                    break;
+                case 2:
+                    searchPatientName();
+                    break;
+                case 3:
+                    searchPatientId();
+                    break;
+                case 4:
+                    flag = false;
+                    break;
+            }
+        }
+    }
 
 
 
