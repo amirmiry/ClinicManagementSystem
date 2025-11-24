@@ -177,6 +177,22 @@ class Program
     }
 
 
+    //jost jo bimar esm in p list
+    static void searchPatientName()
+    {
+        bool found = false;
+        Console.Write("Esm Bimar: ");
+        string n = Console.ReadLine();
+        foreach (var p in patients)
+            if (p.name == n)
+            {
+                p.namayeshEtelaat();
+                found = true;
+            }
+        if (!found)
+            Console.WriteLine("Not found");
+
+    }
 
 
 
