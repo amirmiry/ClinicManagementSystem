@@ -15,7 +15,7 @@ This project is beginner-friendly and great for practicing Object-Oriented Progr
 
 
 
-# 📌 Features
+## 📌 Features
 ## 👤 Person Management (Base Class)
 
 - Abstract class Person contains shared properties:
