@@ -80,7 +80,12 @@ class Employee : Person
 class Program
 {
     
+    static List<Patient> patients = new List<Patient>();
+    static List<Doctor> doctors = new List<Doctor>();
+    static List<Employee> employees = new List<Employee>();
+    static List<string> visits = new List<string>();
 
 
-    
+
+
 }
