@@ -270,7 +270,7 @@ class Program
 
         doctors.Add(new Doctor(id, n, l,num, s));
     }
-    
+
    //tedad doctor 
     static void showDoctors()
     {
@@ -279,6 +279,41 @@ class Program
         else
             foreach (var d in doctors)
                 d.namayeshEtelaat();
+    }
+
+
+    static void menuEmployees()
+    {
+        bool Flag = true;
+        while (Flag)
+        {
+            Console.WriteLine(" panel Karmandan:");
+            Console.WriteLine("1.Karmand jadid");
+            Console.WriteLine("2.Jstjo ba Esm ");
+            Console.WriteLine("3.Jostjo ba id");
+            Console.WriteLine("4.Exit");
+            int c;
+            c = Convert.ToInt32(Console.ReadLine());
+
+            switch (c)
+            {
+                case 1:
+                    addEmployee();
+                    break;
+                case 2:
+                    searchEmployeeName();
+                    break;
+                case 3:
+                    searchEmployeeId();
+                    break;
+                case 4:
+                    Flag = false;
+                    break;
+                default:
+                    Console.Write("Try again . . .");
+                    break;
+            }
+        }
     }
 
 
