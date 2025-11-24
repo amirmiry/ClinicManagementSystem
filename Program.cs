@@ -209,7 +209,37 @@ class Program
         Console.WriteLine("Not found");
     }
 
+ // ===== Doctors =====
+    static void menuDoctors()
+    {
+        bool flag = true;
+        while (flag)
+        {
+            Console.WriteLine("Panel Doctor:");
+            Console.WriteLine("1.Doctor Jadid");
+            Console.WriteLine("2.Namayesh doctor");
+            Console.WriteLine("3.Exit");
+            int c;
+            c = Convert.ToInt32(Console.ReadLine());
 
+            switch (c)
+            {
+                case 1:
+                    addDoctor();
+                    break;
+                case 2:
+                    showDoctors();
+                    break;
+                case 3:
+                    flag = false;
+                    break;
+                default:
+                    Console.Write("Peyda nashood !");
+                    break;
+
+            }
+        }
+    }
 
 
 }
