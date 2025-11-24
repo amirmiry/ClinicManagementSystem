@@ -32,3 +32,14 @@ abstract class Person
 
     public abstract void namayeshEtelaat();
 }
+
+
+class Patient : Person
+{
+    public Patient(int id, string name, string lastname, int Num) : base(id, name, lastname, Num) { }
+
+    public override void namayeshEtelaat()
+    {
+        Console.WriteLine($"Patient: {Id} \n{name} \n{lastname}\n {Number}");
+    }
+}
