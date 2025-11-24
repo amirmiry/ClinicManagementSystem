@@ -43,3 +43,18 @@ class Patient : Person
         Console.WriteLine($"Patient: {Id} \n{name} \n{lastname}\n {Number}");
     }
 }
+
+
+class Doctor : Person
+{
+    public string spec;
+
+    public Doctor(int id, string name, string lastname, int Num, string SP) : base(id, name, lastname, Num)
+    {
+        spec = SP;
+    }
+    public override void namayeshEtelaat()
+    {
+        Console.WriteLine($"Doctor: {Id}/n{name}/n{lastname}\n{Number}\nSpec:{spec}");
+    }
+}
