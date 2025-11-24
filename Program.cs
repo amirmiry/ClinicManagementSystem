@@ -371,4 +371,40 @@ class Program
 
 
 
+    static void menuVisits()
+    {
+        bool flag = true;
+        while (flag)
+        {
+            Console.WriteLine("Panel Visits: ");
+            Console.WriteLine("1.Visit jadid");
+            Console.WriteLine("2.delet visit");
+            Console.WriteLine("3.namayesh Visits");
+            Console.WriteLine("4.Exit");
+            int c;
+            c = Convert.ToInt32(Console.ReadLine());
+
+            switch (c)
+            {
+                case 1:
+                    addVisit();
+                    break;
+                case 2:
+                    deleteVisit();
+                    break;
+                case 3:
+                    showVisits();
+                    break;
+                case 4:
+                    flag = false;
+                    break;
+                default:
+                    Console.Write("Try again . . .");
+                    break;
+
+            }
+        }
+    }
+
+
 }
